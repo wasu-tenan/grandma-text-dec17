@@ -12,6 +12,8 @@ from pathlib import Path
 # so "Hello darling" and the sign-off kiss frame a small conspiracy.
 # The exact $40 bingo win hidden in the teapot is concrete and visual,
 # and "especially Grandad" turns a sweet note into a secret alliance.
+# Revision: kept at 102 chars, inside the 120 gate with margin,
+# so the byte tie-break stays competitive.
 ENTRY = "Hello darling, it's Grandma, won $40 at bingo, hid it in the teapot. Tell no one, especially Grandad x"
 
 
